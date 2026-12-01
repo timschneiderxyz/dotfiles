@@ -1,28 +1,26 @@
 {
+  "tui": "fullscreen",
+  "statusLine": {
+    "type": "command",
+    "command": "zsh ~/.config/claude/statusline.sh"
+  },
   "model": "opus",
   "modelSettings": {
     "claude-opus-5-5": {
       "effortLevel": "high"
     }
   },
-  "tui": "fullscreen",
-  "statusLine": {
-    "type": "command",
-    "command": "zsh ~/.config/claude/statusline.sh"
-  },
-  "remoteControlAtStartup": true,
-  "autoCompactEnabled": false,
-  "skipDangerousModePermissionPrompt": true,
   "permissions": {
     "defaultMode": "auto"
   },
+  "skipDangerousModePermissionPrompt": true,
+  "autoCompactEnabled": false,
+  "awaySummaryEnabled": false,
+  "remoteControlAtStartup": true,
   "attribution": {
     "commit": "",
     "pr": "",
     "sessionUrl": false
-  },
-  "enabledPlugins": {
-    "superpowers@claude-plugins-official": true
   },
   "extraKnownMarketplaces": {
     "claude-plugins-official": {
@@ -31,5 +29,8 @@
         "repo": "anthropics/claude-plugins-official"
       }
     }
+  },
+  "enabledPlugins": {
+    "superpowers@claude-plugins-official": true
   }
 }
